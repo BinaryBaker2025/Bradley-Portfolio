@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">NorthCOast Power Placeholder</title>
+  <desc id="desc">Placeholder image for a solar business website screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dce7f2" />
+      <stop offset="100%" stop-color="#8ab2d7" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <rect x="88" y="72" width="1104" height="576" rx="28" fill="#f8fbfe" opacity="0.94" />
+  <rect x="140" y="130" width="1000" height="84" rx="12" fill="#cde0f3" />
+  <rect x="140" y="260" width="1000" height="220" rx="20" fill="#b5d0ea" />
+  <rect x="140" y="516" width="430" height="70" rx="18" fill="#1f5b91" />
+  <rect x="606" y="516" width="240" height="70" rx="18" fill="#dfb55b" />
+  <text x="140" y="614" fill="#1d4265" font-size="52" font-family="Arial, sans-serif">NorthCOast Power - screenshot</text>
+</svg>
